@@ -1,7 +1,7 @@
+import 'package:beritanews/services/news_services.dart';
 import 'package:get/get.dart';
 import '../models/article.dart';
 import '../models/news_category.dart';
-import 'package:kabarind/services/news_services.dart';
 
 class NewsController extends GetxController {
   // Observable variables
